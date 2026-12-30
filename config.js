@@ -7,7 +7,7 @@ window.PRAXI_CONFIG = {
   whatsappGroup: "https://chat.whatsapp.com/L5VvHhLlQg7BJpgCGLiM5b",
 
   // Official Cohort 1 waitlist Google Form.
-  waitlistFormUrl: "[https://forms.gle/DHy6GSfFaqrkTQnP6",
+  waitlistFormUrl: "https://forms.gle/DHy6GSfFaqrkTQnP6",
 
   // Official PRAXIA email for payment verification, certificates and inquiries.
   paymentContactEmail: "praxia21@gmail.com",
